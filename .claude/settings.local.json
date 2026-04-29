@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet add:*)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet ef migrations:*)",
+      "Bash(dotnet run)",
+      "Bash(pkill:*)",
+      "Bash(dotnet test:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: Financial Chat Application\n\nImplemented features:\n- Clean Architecture with .NET 10\n- ASP.NET Core Identity for authentication\n- SignalR for real-time chat\n- Stock quote bot with System.Threading.Channels\n- SQLite database with EF Core\n- Razor Pages UI\n- Unit tests \\(9 tests passing\\)\n\nAll mandatory and bonus features completed.\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
