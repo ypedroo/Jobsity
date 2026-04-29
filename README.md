@@ -15,9 +15,9 @@ A real-time browser-based chat application built with .NET 10 that allows users 
 - ✅ Unit tests for core functionality
 
 ### Bonus Features ✅
-- ✅ ASP.NET Core Identity for user authentication
-- ✅ Error handling for invalid stock codes and bot exceptions
-- ✅ Multiple chatroom support (infrastructure ready)
+- ✅ **Multiple chatrooms** with UI for creating and switching between rooms
+- ✅ **ASP.NET Core Identity** for user authentication
+- ✅ **Error handling** for invalid stock codes and bot exceptions
 
 ## Architecture
 
@@ -126,6 +126,31 @@ AAPL.US quote is $93.42 per share
 ```
 
 **Note:** Stock commands are NOT saved to the database. The bot message IS saved.
+
+### 5. Multiple Chatrooms
+
+The application supports multiple chatrooms:
+
+**View Chatrooms:**
+- The left sidebar shows all available chatrooms
+- The currently active chatroom is highlighted
+- Click any chatroom name to switch to it
+
+**Create New Chatroom:**
+- Click the "Create Room" button in the sidebar
+- Enter a chatroom name (3-50 characters)
+- Click "Create" to create the new chatroom
+- You'll be automatically redirected to the new room
+
+**Features:**
+- Each chatroom maintains its own message history
+- Stock bot commands work in all chatrooms
+- Messages are isolated per chatroom
+- Last 50 messages displayed per chatroom
+
+## Deployment
+
+For production deployment, see [DEPLOYMENT.md](DEPLOYMENT.md) for detailed instructions on publishing for different platforms.
 
 ## Testing
 
