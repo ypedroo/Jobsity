@@ -297,4 +297,4 @@ This project was created as a technical assessment for Jobsity.
 
 ## Author
 
-Technical Assessment Solution - 2026
+Ynoa Pedro - 2026
